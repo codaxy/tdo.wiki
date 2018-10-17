@@ -1,6 +1,3 @@
-Getting started with development
-
-
 Fork and clone the repository
 
 If You do not know react get some basic understanding.
